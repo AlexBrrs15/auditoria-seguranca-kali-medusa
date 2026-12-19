@@ -1,3 +1,4 @@
+ HEAD
 # Auditoria de Segurança com Kali Linux e Medusa
 
 ## 1. Apresentação
@@ -99,3 +100,6 @@ Além disso, a atividade reforçou a importância de medidas preventivas para re
 - MEDUSA. Documentação oficial. Disponível em: http://www.foofus.net/jmk/medusa/medusa.html.
 - NMAP. Documentação oficial. Disponível em: https://nmap.org/book/.
 - DVWA. Damn Vulnerable Web Application. Disponível em: http://www.dvwa.co.uk/.
+=======
+# auditoria-seguranca-kali-medusa
+ c19e27dcd96349a1f7e99dafe527312207590869
